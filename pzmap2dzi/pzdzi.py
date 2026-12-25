@@ -554,10 +554,8 @@ class PZDZI(DZI):
         to_delete = []
         for coord in coord_map:
             ux, uy = coord
-            cx = ux * self.source_unit_size // self.cell_size
-            cy = uy * self.source_unit_size // self.cell_size
             for rx, ry, rw, rh in self.unit_range:
-                if rx <= cx < rx + rw and ry <= cy < ry + rh:
+                if rx <= ux < rx + rw and ry <= uy < ry + rh:
                     break
             else:
                 to_delete.append(coord)

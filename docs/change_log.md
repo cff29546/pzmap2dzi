@@ -1,5 +1,8 @@
 # Change log
 
+# 2026-12-25: 1.1.18 + UI 1.1.14
+* Fix `render_cell_range` for save render
+
 # 2026-08-28: 1.1.17 + UI 1.1.14
 
 * Add texture filtering to skip textures by name pattern
